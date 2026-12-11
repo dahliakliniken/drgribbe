@@ -46,7 +46,7 @@ App Router icon files in `src/app/` are `favicon.ico`, `icon.png`, and `apple-ic
 
 [`src/app/robots.ts`](src/app/robots.ts):
 
-- **Production:** allow `/`, disallow `NOINDEX_PATHS`, sitemap `{SITE_URL}/sitemap.xml`
+- **Production:** allow `/`, sitemap `{SITE_URL}/sitemap.xml`. `NOINDEX_PATHS` are deliberately not disallowed, because crawlers must be able to reach a page to see its `noindex`
 - **Vercel preview** (`VERCEL_ENV === 'preview'`): disallow `/` and omit the sitemap
 
 [`src/proxy.ts`](src/proxy.ts) also sets `X-Robots-Tag: noindex, nofollow` on preview responses.
@@ -65,10 +65,9 @@ Current types:
 | `MedicalClinic` | Homepage (`jsonld-clinic`): lean clinic entity (name, url, description, founder, specialty, areaServed, sameAs, `parentOrganization: ORG_ID`). Full NAP (phone, email, `PostalAddress`, clinic image) is on `/kontakt-och-besok` (`jsonld-clinic-contact`). Both use `CLINIC_ID`. |
 | `FAQPage` | `/fragor-och-svar` |
 | `BreadcrumbList` | Public pages with visible breadcrumbs |
-| `Quotation` | Homepage testimonials |
 | `MedicalWebPage` plus `ItemList` / `SurgicalProcedure` / `TherapeuticProcedure` / `MedicalDevice` | Matching treatment pages |
 
-Use stable public image URLs (`/images/...`), not hashed `/_next/static/media/...` paths. Entity `@id`s (`CLINIC_ID`, `ORG_ID`, page `#breadcrumb` / `#faq` / testimonial ids) must stay unique and stable.
+Use stable public image URLs (`/images/...`), not hashed `/_next/static/media/...` paths. Entity `@id`s (`CLINIC_ID`, `ORG_ID`, page `#breadcrumb` / `#faq`) must stay unique and stable.
 
 ## FAQ
 
@@ -82,7 +81,7 @@ Home has no visible breadcrumbs and no `BreadcrumbList`. `/tack-for-din-bokning`
 
 ## Testimonials
 
-The homepage [`Testimonials`](src/app/components/surfaces/Testimonials/Testimonials.tsx) Server Component shuffles the source list once per render and shows three cards. The same `selectedTestimonials` array is emitted as `Quotation` JSON-LD (`jsonld-testimonials`). This is not `Review` / `AggregateRating`, and the selection is not a fixed list.
+The homepage [`Testimonials`](src/app/components/surfaces/Testimonials/Testimonials.tsx) Server Component shuffles the source list once per render and shows three cards. They have no JSON-LD: reviews a business shows about itself are not eligible for Google review stars, and markup would only repeat reviewers' names.
 
 ## Semantic HTML
 

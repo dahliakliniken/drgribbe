@@ -8,6 +8,7 @@ import { Card } from '@/components/surfaces/Card'
 import { H1 } from '@/components/typography/H1'
 import { H2 } from '@/components/typography/H2'
 import { P } from '@/components/typography/P'
+import { BUSINESS_PHONE_HREF } from '@/data/businessData'
 import locationImage from '@/public/images/wonna-tower-img-7027.jpg'
 
 import { BgColors } from '../types'
@@ -32,7 +33,7 @@ const KontaktOchBesok = () => {
             <Image
               src={locationImage}
               alt={
-                'En bild på entrén till Wonna Tower, där Dahlia kliniken finns '
+                'En bild på entrén till Wonna Tower, där Dahliakliniken finns'
               }
               className="max-h-[calc(100dvh-80px)] object-cover object-center"
             />
@@ -47,7 +48,9 @@ const KontaktOchBesok = () => {
                     <P>
                       {t.rich('contact.phone', {
                         phone: (chunks) => (
-                          <span className="block">{chunks}</span>
+                          <a className="block" href={BUSINESS_PHONE_HREF}>
+                            {chunks}
+                          </a>
                         )
                       })}
                     </P>

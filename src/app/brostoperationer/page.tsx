@@ -12,7 +12,7 @@ import { getLastModified } from '@/utils/getLastModified'
 import Brostoperationer from './Brostoperationer'
 
 export const metadata = createPageMetadata({
-  title: 'Bröstoperationer i Stockholm - Dahliakliniken',
+  title: 'Bröstoperation: så går det till - Dahliakliniken',
   description:
     'Estetisk bröstförstoring, bröstlyft och bröstförminskning hos Dr Örjan Gribbe i Stockholm. Vi följer dig från konsultation till slutkontroll.',
   path: '/brostoperationer'
@@ -29,7 +29,7 @@ export default async function Page() {
         '@type': 'MedicalWebPage',
         '@id': canonical,
         url: canonical,
-        name: 'Bröstoperationer i Stockholm - Dahliakliniken',
+        name: 'Bröstoperation: så går det till - Dahliakliniken',
         inLanguage: 'sv-SE',
         description:
           'Översikt över våra bröstoperationer i Stockholm – bröstförstoring, bröstlyft och bröstförminskning – samt information om konsultation, operationsdag och återhämtning.',

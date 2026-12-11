@@ -83,7 +83,7 @@
       "beforeOperationTitle": "Förberedelser inför din operation",
       "beforeOperationIntro": "Det är en rad saker du ska tänka på inför din operation.",
       "afterOperationTitle": "Efter din operation",
-      "aftercareTitle": "När du lämnat kliniken och tiden from till första återbesöket",
+      "aftercareTitle": "När du lämnat kliniken och tiden fram till första återbesöket",
       "afterFirstReturnVisitTitle": "Efter första återbesöket"
     },
     "altText": {
@@ -274,7 +274,7 @@
       "sectionTitle": "Komplikationer",
       "accordion": {
         "capsule": {
-          "title": "Kapsebildning, hård kapsel, kapselkontraktion.",
+          "title": "Kapselbildning, hård kapsel, kapselkontraktion.",
           "content": {
             "bold1": "Kapseln, en naturlig följd av en bröstoperation.",
             "text1": "När bröstimplantat eller något annat främmande material läggs in i kroppen reagerar kroppen med att bilda en hinna, ett hölje av ärrvävnad runt bröstimplantaten. Denna ärrvävnad kallas för en kapsel och är kroppens naturliga sätt att ta hand om bröstimplantaten. Normalt så skapar kroppen en mjuk, tunn kapsel vilket gör att när man känner på brösten så känner man inte kapseln utan man känner bröstens och bröstimplantatens naturliga mjukhet. I sällsynta fall (under 1%) och oftast bara på ena sidan bildar kroppen ett tjockare och hårdare kapsel vilket gör att det drabbade bröstet känns fastare och hårdare. Man brukar prata om hård kapsel. Det är då inte heller ovanligt att den förtjockade och fastare kapseln drar ihop sig vilket gör att bröstimplantatet och bröstet upplevs mindre i volym och ofta även smalare. Detta kallas för kapselsammandragning eller kapselkontraktion. När kapseln drar ihop sig brukar den också putta upp bröstimplantatet på bröstkorgen vilket gör att bröstet får ett mer onaturligt och up-pushat utseende. En tjockare kapsel som drar ihop sig kan även skapa mer eller mindre uttalade smärtor. Dessa smärtor kan vara konstanta men det är vanligare att de kommer och går. Hur tydliga symtomen är varierar mycket från patient till patient. Ibland ger det mycket diskreta symtom och ibland, särskilt om den fått utvecklas under många år, så ger den tydligare symtom. ",
