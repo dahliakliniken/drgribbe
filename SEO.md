@@ -46,7 +46,7 @@ App Router icon files in `src/app/` are `favicon.ico`, `icon.png`, and `apple-ic
 
 [`src/app/robots.ts`](src/app/robots.ts):
 
-- **Production:** allow `/`, disallow `NOINDEX_PATHS`, sitemap `{SITE_URL}/sitemap.xml`
+- **Production:** allow `/`, sitemap `{SITE_URL}/sitemap.xml`. `NOINDEX_PATHS` are deliberately not disallowed, because crawlers must be able to reach a page to see its `noindex`
 - **Vercel preview** (`VERCEL_ENV === 'preview'`): disallow `/` and omit the sitemap
 
 [`src/proxy.ts`](src/proxy.ts) also sets `X-Robots-Tag: noindex, nofollow` on preview responses.
