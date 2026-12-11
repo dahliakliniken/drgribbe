@@ -5,6 +5,7 @@ import { useTranslations } from 'next-intl'
 import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 
+import { BUSINESS_PHONE_HREF } from '@/data/businessData'
 import { useFocusTrap } from '@/hooks/useFocusTrap'
 
 import { ChevronIcon } from '../icons/ChevronIcon'
@@ -171,7 +172,15 @@ export const DropdownMenu: React.FC = () => {
                 )
               })}
             </span>
-            <span>{tContact('phone')}</span>
+            <span>
+              {tContact.rich('phone', {
+                phone: (chunks) => (
+                  <a href={BUSINESS_PHONE_HREF} tabIndex={isOpen ? 0 : -1}>
+                    {chunks}
+                  </a>
+                )
+              })}
+            </span>
             <p className="mt-2 mb-2 text-lg font-light text-white">
               {tContact('socialMedia')}
             </p>

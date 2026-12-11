@@ -2,6 +2,8 @@
 
 import { useTranslations } from 'next-intl'
 
+import { BUSINESS_PHONE_HREF } from '@/data/businessData'
+
 import { Button } from '../inputs/Button'
 import { A } from '../typography/A'
 import { SocialMediaLinks } from './SocialMediaLinks'
@@ -20,7 +22,11 @@ export const Footer = () => {
             )
           })}
         </span>
-        <span>{t('phone')}</span>
+        <span>
+          {t.rich('phone', {
+            phone: (chunks) => <a href={BUSINESS_PHONE_HREF}>{chunks}</a>
+          })}
+        </span>
         <Button
           className="justify-center text-base underline"
           inverted

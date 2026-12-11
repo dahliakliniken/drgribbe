@@ -6,14 +6,14 @@
     },
     "contact": {
       "heading": "Kontakta oss",
-      "phone": "Telefon: <phone>08- 520 278 78</phone>",
+      "phone": "Telefon: <phone>08-520 278 78</phone>",
       "email": "Email: <email>info@dahliakliniken.se</email>"
     },
     "location": {
       "heading": "Kungsholmen",
       "mapTitle": "Karta till Dahliakliniken på Kungsholmen",
       "address": "Sankt Göransgatan 126, mittemot Sankt Görans sjukhus",
-      "addressDetails": "Vår mottagning ligger på plan1 i Wonna Tower."
+      "addressDetails": "Vår mottagning ligger på plan 1 i Wonna Tower."
     },
     "parking": {
       "heading": "Parkering",

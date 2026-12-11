@@ -17,6 +17,8 @@ export const BUSINESS_CONTACT = {
   email: 'info@dahliakliniken.se'
 }
 
+export const BUSINESS_PHONE_HREF = `tel:${BUSINESS_CONTACT.telephone.replaceAll(' ', '')}`
+
 export const BUSINESS_SOCIAL = {
   facebook: 'https://www.facebook.com/dahliakliniken',
   instagram: 'https://www.instagram.com/dahliakliniken'
