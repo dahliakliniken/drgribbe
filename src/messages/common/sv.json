@@ -7,11 +7,16 @@
   "bookNow": "Boka tid",
   "readMore": "Läs mer",
   "readLess": "Läs mindre",
+  "opensInNewTab": "(öppnas i en ny flik)",
   "menu": "Meny",
   "bookTimeAndConsultation": "Boka tid / konsultation",
   "linktoFaq": "Här har vi samlat fler frågor och svar om estetiska bröstoperationer",
   "altText": {
     "dahliaLogo": "Logotypen för Dahlia"
+  },
+  "sfep": {
+    "membership": "Dr Örjan Gribbe är medlem i (SFEP) <link>Svensk Förening för Estetisk Plastikkirurgi.</link>",
+    "logoAlt": "SFEP:s logotyp"
   },
   "lastUpdatedLabel": "Senast uppdaterad:",
   "testimonials": {

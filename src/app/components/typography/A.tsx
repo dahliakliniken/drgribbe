@@ -1,4 +1,6 @@
 import classNames from 'classnames'
+import { ExternalLink } from 'lucide-react'
+import { useTranslations } from 'next-intl'
 import Link from 'next/link'
 import { forwardRef } from 'react'
 
@@ -12,6 +14,26 @@ type AProps = {
   inverted?: boolean
   small?: boolean
   overlay?: boolean
+}
+
+const isExternalHref = (href: string) => /^(https?:)?\/\//i.test(href)
+
+const ExternalIndicator = () => {
+  const t = useTranslations('common')
+
+  return (
+    <>
+      {/* Word joiner + nowrap keep the arrow on the same line as the last word */}
+      <span className="whitespace-nowrap">
+        {'\u2060'}
+        <ExternalLink
+          aria-hidden="true"
+          className="ml-0.5 inline size-[1em] align-[-0.1em]"
+        />
+      </span>
+      <span className="sr-only"> {t('opensInNewTab')}</span>
+    </>
+  )
 }
 
 export const A = forwardRef<HTMLAnchorElement, AProps>(
@@ -57,6 +79,23 @@ export const A = forwardRef<HTMLAnchorElement, AProps>(
       [linkClass]: !buttonStyle,
       [overlayClass]: overlay
     })
+
+    if (isExternalHref(href)) {
+      return (
+        <a
+          href={href}
+          className={combinedClass}
+          ref={ref}
+          onClick={onClick}
+          target="_blank"
+          rel="noopener noreferrer"
+          {...props}
+        >
+          {children}
+          <ExternalIndicator />
+        </a>
+      )
+    }
 
     return (
       <Link

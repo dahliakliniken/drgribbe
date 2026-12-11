@@ -5,6 +5,7 @@ import { Section } from '@/components/layout/Section'
 import { SpaceContainer } from '@/components/layout/SpaceContainer'
 import { Card } from '@/components/surfaces/Card'
 import { Li } from '@/components/surfaces/Li'
+import { SfepMembership } from '@/components/surfaces/SfepMembership'
 import { Ul } from '@/components/surfaces/Ul'
 import { A } from '@/components/typography/A'
 import { H1 } from '@/components/typography/H1'
@@ -35,6 +36,7 @@ const Garanti = () => {
             <P white>{t('hero.preamble1')}</P>
             <P white>{t('hero.preamble2')}</P>
             <P white>{t('hero.preamble3')}</P>
+            <SfepMembership />
           </Pillar>
         }
       />

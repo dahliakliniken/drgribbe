@@ -19,6 +19,7 @@ import { TreatmentBox } from './components/layout/TreatmentBox'
 import { Card } from './components/surfaces/Card'
 import { Hero } from './components/surfaces/Hero'
 import { JsonLd } from './components/surfaces/JsonLd'
+import { SfepMembership } from './components/surfaces/SfepMembership'
 import Testimonials from './components/surfaces/Testimonials/Testimonials'
 import { A } from './components/typography/A'
 import { H1 } from './components/typography/H1'
@@ -142,9 +143,6 @@ export default async function Home() {
             <span className="imagetext-inline">
               {tPage('profileCard.paragraph1')}
             </span>
-            <span className="imagetext-inline">
-              <A href={'https://sfep.se/'}>{tPage('profileCard.linkpre')}</A>
-            </span>
 
             <SpaceContainer noPadding spaceTop>
               <H2 id="om-kliniken" className="scroll-mt-4 lg:scroll-mt-24">
@@ -229,6 +227,7 @@ export default async function Home() {
                 })}
               </P>
             </div>
+            <SfepMembership />
           </Pillar>
         }
       />
